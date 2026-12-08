@@ -1,0 +1,246 @@
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #c59320;
+    color: #333333;
+    line-height: 1.7;
+}
+
+/* Hlavička stránky */
+header {
+    background: linear-gradient(135deg, #563d7c, #9471c5);
+    color: white;
+    text-align: center;
+    padding: 45px 20px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 38px;
+}
+
+header p {
+    font-size: 18px;
+    margin-bottom: 0;
+}
+
+/* Navigácia */
+nav {
+    background-color: #392653;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 18px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #f3d28b;
+}
+
+/* Hlavný obsah */
+main {
+    max-width: 1100px;
+    margin: auto;
+    padding: 25px 20px;
+}
+
+.uvod,
+.zaver {
+    background-color: white;
+    padding: 25px;
+    margin: 25px 0;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px #0000000d;
+}
+
+h2 {
+    color: #563d7c;
+}
+
+.nadpis-sekcie {
+    text-align: center;
+    margin: 40px 0 25px;
+}
+
+/* Karty kníh */
+.knihy {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+
+
+.Exaria:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 8px 20px rgb(0 0 0);
+}
+.lotr-text{
+    color: black;
+}
+.lotr-h3{
+    color: black;
+}
+.kniha-lotr {
+    background-color: black;
+    background: linear-gradient(100deg, #000000, #c68f12);
+    width: 310px;
+    padding: 50px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px #00000012;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+.zaner-lotr {
+    display: inline-block;
+    background-color: #D4AF37;
+    color: #563d7c;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+}
+.kniha-lotr:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 8px 20px #000000;}
+.kniha-lotm {
+    background-color: #000000;
+    background: linear-gradient(135deg, #000000, #ff0000);
+    width: 310px;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px #00000012;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.kniha-lotm:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 8px 20px #000000;
+}
+.kniha-lotm h3 {
+    color: #2a2930;
+    margin-bottom: 0;
+    font-size: 23px;
+}
+.zaner-lotm {
+    display: inline-block;
+    background-color: #2a2930;
+    color: #ff0000;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+}
+.kniha-lotr {
+    background-color: black;
+    background: image();
+    width: 310px;
+    padding: 50px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px #00000012;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+.Exaria h3 {
+    color: darkblue;
+    margin-bottom: 0;
+    font-size: 23px;
+}
+.Exaria {
+    background-color: white;
+    background: linear-gradient(135deg, blue, white);
+    width: 310px;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px #00000012;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+.autorautor_radek {
+    color: #c59320;
+    font-style: italic;
+    margin-top: 5px;
+}
+
+.obrazok_Exaria {
+    height: 236px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 65px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    margin-top: 40px ;
+}
+
+.obalka1 {
+}
+
+.obalka2 {
+    background: linear-gradient(135deg, #a9c7ec, #6655a6);
+}
+
+.lotm {
+    margin: 50px;
+}
+
+.zaner_exaria {
+    display: inline-block;
+    background-color: blue;
+    color: white;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+/* Záverečná časť */
+.zaver {
+    margin-top: 45px;
+}
+
+.podpis {
+    color: #76529c;
+    font-weight: bold;
+    font-style: italic;
+}
+
+/* Päta stránky */
+footer {
+    background-color: #392653;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 35px;
+}
+
+/* Zobrazenie na mobiloch */
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 28px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 5px 8px;
+    }
+
+    .kniha {
+        width: 100%;
+    }
+
+    main {
+        padding: 15px;
+    }
+}
